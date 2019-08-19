@@ -4,15 +4,15 @@ Welcome to the SimcoeCountyWebViewer wiki!
 
 #### ADVANCED MODE
 
-http://opengis.simcoe.ca/?MODE=ADVANCED
+https://opengis.simcoe.ca/?MODE=ADVANCED
 
 #### OPEN LAYER GROUP
 
-http://opengis.simcoe.ca?GROUP=Recreation
+https://opengis.simcoe.ca?GROUP=Recreation
 
 #### ZOOM TO ROLL NUMBER
 
-http://opengis.simcoe.ca/?MODE=ADVANCED&ARN=434601000208400
+https://opengis.simcoe.ca/?MODE=ADVANCED&ARN=434601000208400
 
 #### MY MAPS
 
