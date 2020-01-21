@@ -1,3 +1,17 @@
+## Geoserver Layer Group Config (Group Loader) Keywords
+
+Map Zoom level
+#### MAP_ZOOM=10
+
+Map Center
+#### MAP_CENTER=-8878504.68, 5543492.45
+
+Map Center
+#### MAP_CENTER=-8878504.68, 5543492.45
+
+Default group to display on load
+DEFAULT_GROUP=All_Layers
+
 ## Geoserver Layer Keywords
 
 This controls which field/column is used to display in the identify tool.
