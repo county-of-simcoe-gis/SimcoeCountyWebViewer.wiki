@@ -7,7 +7,7 @@ Map Center
 #### MAP_CENTER=-8878504.68, 5543492.45
 
 Default group to display on load
-#### DEFAULT_GROUP=All_Layers
+#### DEFAULT_GROUP=simcoe:All_Layers
 
 ## Geoserver Layer Keywords
 
