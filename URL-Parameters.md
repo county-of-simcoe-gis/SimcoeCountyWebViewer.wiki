@@ -21,6 +21,10 @@ https://opengis.simcoe.ca/?TAB=MyMaps
 https://opengis.simcoe.ca/?X=-8877179.097241182&Y=5534758.639315502  
 https://opengis.simcoe.ca/?X=-79.74503517150879&Y=44.44612812682391&SR=WGS84
 
+#### EXTENT
+
+https://opengis.simcoe.ca/?XMIN=-8887065.627167938&YMIN=5538906.228302888&XMAX=-8874090.44161653&YMAX=5549836.723347669  
+
 #### TOOLS
 
 https://opengis.simcoe.ca/?TOOL=Measure
