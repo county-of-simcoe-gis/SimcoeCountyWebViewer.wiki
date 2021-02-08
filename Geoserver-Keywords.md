@@ -4,7 +4,7 @@ Map Zoom level
 #### MAP_ZOOM=10
 
 Map Center
-#### MAP_CENTER=-8878504.68, 5543492.45
+#### MAP_CENTER=-8878504.680, 5543492.450
 
 Default group to display on load
 #### DEFAULT_GROUP=simcoe:All_Layers
