@@ -25,4 +25,10 @@ Welcome to the SimcoeCountyWebViewer wiki!
 * ## [List View](https://github.com/county-of-simcoe-gis/SimcoeCountyWebViewer/tree/master/docs/Layers#list-view)
 * ## [Folder View](https://github.com/county-of-simcoe-gis/SimcoeCountyWebViewer/tree/master/docs/Layers#folder-view)
 
-
+# Tools
+* ## [Add Data](https://github.com/county-of-simcoe-gis/SimcoeCountyWebViewer/tree/master/docs/Tools/Add%20Data#add-data-tool)
+> * ### [File](https://github.com/county-of-simcoe-gis/SimcoeCountyWebViewer/tree/master/docs/Tools/Add%20Data#file)
+> > * #### [Supported Formats](https://github.com/county-of-simcoe-gis/SimcoeCountyWebViewer/tree/master/docs/Tools/Add%20Data#supported-formats)
+> * ### [URL](https://github.com/county-of-simcoe-gis/SimcoeCountyWebViewer/tree/master/docs/Tools/Add%20Data#url)
+> > * #### [URL Types](https://github.com/county-of-simcoe-gis/SimcoeCountyWebViewer/tree/master/docs/Tools/Add%20Data#url-types)
+> * ### [Services](https://github.com/county-of-simcoe-gis/SimcoeCountyWebViewer/tree/master/docs/Tools/Add%20Data#services)
